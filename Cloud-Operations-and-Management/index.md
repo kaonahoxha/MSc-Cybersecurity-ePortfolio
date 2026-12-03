@@ -379,6 +379,44 @@ This is an architecture design and logical simulation. OpenStack, Azure, VPN con
 
 The model generated 36 readings and five local alerts. Four alerts occurred during the simulated WAN outage. After reconnection, all selected records reached the cloud model. JSON payload bytes fell by 24.55% compared with forwarding every raw reading; this is a model result, not measured network performance.
 
+### Summative team project and individual peer evaluation
+
+- [x] I have submitted the Group 3 team report on Azure Resource Manager.
+- [x] I have completed and submitted my individual peer evaluation.
+- [x] I have recorded the team-report feedback and identified improvements.
+
+The team report received **68% (Merit)**. This is the team-report result; I have not recorded a separate peer-evaluation grade here.
+
+#### My contribution
+
+I wrote Section 4 on infrastructure design and the conclusion. My design proposed a development web application using an Azure virtual machine, networking and persistent upload storage, defined through an ARM template. This was a proposed architecture, not a deployed Azure environment.
+
+I also prepared the team contract, coordinated contributions and deadlines, edited and shortened the report, and checked citations against the reference list before submitting the team document. Collaboration took place asynchronously through WhatsApp and Google Docs. Each member contributed their allocated section, and the group reviewed the draft.
+
+#### Feedback and my response
+
+The tutor highlighted the infrastructure design and balanced evaluation of the case-study evidence as the strongest aspects. The feedback also recognised discussion of governance, resource lifecycles and the distinction between repeatable automation and secure or appropriate design. The structure, referencing and collaboration records were positively assessed.
+
+Two areas limited the work: insufficient direct comparison with competing infrastructure frameworks and heavy reliance on Microsoft documentation. These points explain why careful evaluation of ARM's limitations did not, by itself, establish a sufficiently comparative argument.
+
+#### My reflection
+
+Writing a concrete design helped me move beyond listing cloud resources. Naming the VM size, region and operating-system image made the proposal easier to assess, while acknowledging the need for load testing prevented those choices from appearing validated. Molly's feedback prompted that additional specificity. Separating upload storage from a disposable VM also made lifecycle decisions part of the architecture rather than an afterthought.
+
+The result showed a gap in my approach to critical analysis. I questioned claims about automation and cost savings, but did not sufficiently test the choice of ARM against alternatives. A stronger argument would explain which requirements favour ARM and which might justify another framework. The same applies to sources: provider documentation can establish supported features, but it needs independent evidence when evaluating organisational outcomes.
+
+The editing work also exposed a teamwork issue. An internal deadline left time for review, but much of the work of reconciling sections, trimming repetition and checking references remained with me. In another project, I would allocate those checks earlier and review short section outlines before full drafts are written.
+
+#### Action plan
+
+| Area | Next action | Evidence of improvement |
+|---|---|---|
+| Comparative analysis | Compare ARM with Terraform and CloudFormation against the same workload requirements, including portability, governance and operational effort | A justified framework choice that explains trade-offs rather than listing features |
+| Source balance | Combine provider documentation with independent academic and industry evidence, checking study methods and limitations | Outcome claims supported by evidence beyond vendor descriptions |
+| Team review | Agree section word allocations, review responsibilities and an early outline checkpoint | Recorded review actions and fewer inconsistencies at final editing |
+
+I retain the submitted team report and confidential peer evaluation privately. This entry records my contribution and learning without publishing teammates' assessments or private messages.
+
 ## Later units and final submission
 
 Before final submission, I will:
