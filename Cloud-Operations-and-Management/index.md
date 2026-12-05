@@ -421,13 +421,9 @@ I retain the submitted team report and confidential peer evaluation privately. T
 
 ### Security audit — Docker and OpenVAS
 
-I deployed OWASP Juice Shop in Docker and performed an unauthenticated Greenbone Community Edition (OpenVAS) scan on 5 December 2026. The scan lasted approximately 3 hours 13 minutes and returned nine informational observations (CVSS 0.0) with no severity-rated findings. I assessed HTTP security headers, the `robots.txt` path, unencrypted HTTP and an inconclusive availability observation.
+The Unit 7 audit was completed and submitted as an **11-page Word document** containing the original analysis, tables, screenshots and Harvard-style references. The scan covered a local Docker deployment of OWASP Juice Shop, reporting nine informational findings and documenting eight timed-out checks and the limitations of network-only scanning.
 
-The most important lesson was about **limits of evidence**: eight vulnerability tests timed out, and generic web application scanning was disabled. A zero-vulnerability count cannot demonstrate that a deliberately vulnerable web application is secure. My recommendations therefore distinguish contextual risk judgements from confirmed scanner findings, and propose additional container, HTTP and application-level validation.
-
-[Read my Unit 7 security audit](artefacts/unit7-openvas-audit.md)
-
-The original exported Greenbone PDF and submitted Word report were attached to my University of Essex Online forum post on 5 December 2026. They are **not** duplicated as binary files in this repository.
+The exact submitted Word document is the authoritative version. Previous GitHub text reconstructions have been removed; the original .docx has **not yet been added to this repository**.
 
 ### Hybrid cloud provider comparison — AWS Outposts and Microsoft Azure Local
 
