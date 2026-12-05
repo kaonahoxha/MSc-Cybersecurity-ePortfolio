@@ -417,6 +417,30 @@ The editing work also exposed a teamwork issue. An internal deadline left time f
 
 I retain the submitted team report and confidential peer evaluation privately. This entry records my contribution and learning without publishing teammates' assessments or private messages.
 
+## Unit 7: Cloud Security Audit and Hybrid Cloud Solutions
+
+### Security audit — Docker and OpenVAS
+
+I deployed OWASP Juice Shop in Docker and performed an unauthenticated Greenbone Community Edition (OpenVAS) scan on 5 December 2026. The scan lasted approximately 3 hours 13 minutes and returned nine informational observations (CVSS 0.0) with no severity-rated findings. I assessed HTTP security headers, the `robots.txt` path, unencrypted HTTP and an inconclusive availability observation.
+
+The most important lesson was about **limits of evidence**: eight vulnerability tests timed out, and generic web application scanning was disabled. A zero-vulnerability count cannot demonstrate that a deliberately vulnerable web application is secure. My recommendations therefore distinguish contextual risk judgements from confirmed scanner findings, and propose additional container, HTTP and application-level validation.
+
+[Read my Unit 7 security audit](artefacts/unit7-openvas-audit.md)
+
+The original exported Greenbone PDF and submitted Word report were attached to my University of Essex Online forum post on 5 December 2026. They are **not** duplicated as binary files in this repository.
+
+### Hybrid cloud provider comparison — AWS Outposts and Microsoft Azure Local
+
+I prepared a brief comparison of two commercial hybrid-cloud infrastructure offerings. AWS Outposts offers AWS-managed infrastructure and a consistent AWS operational model, whereas Azure Local provides more hardware choice and local control with additional customer management obligations. I compared operational responsibility, cloud connectivity, pricing approach, vendor dependence and security governance.
+
+This was a **documentation-based comparison**, not a practical deployment or price benchmark. A decision should be grounded in application requirements, connectivity expectations, staff expertise and total cost.
+
+[Read my hybrid cloud comparison](artefacts/unit7-hybrid-cloud-comparison.md)
+
+### Reflection and next steps
+
+These activities reinforced that evidence quality and scope are as important as tool output: a scan should not be presented as complete without examining its configuration and failures, while a vendor comparison should distinguish provider claims from verified operating outcomes. For a stronger future assessment, I would validate container security settings directly, run application-focused testing and evaluate providers against one specified workload with an explicit costing method.
+
 ## Later units and final submission
 
 Before final submission, I will:
