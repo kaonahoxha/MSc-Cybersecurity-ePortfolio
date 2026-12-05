@@ -423,7 +423,7 @@ I retain the submitted team report and confidential peer evaluation privately. T
 
 The Unit 7 audit was completed and submitted as an **11-page Word document** containing the original analysis, tables, screenshots and Harvard-style references. The scan covered a local Docker deployment of OWASP Juice Shop, reporting nine informational findings and documenting eight timed-out checks and the limitations of network-only scanning.
 
-The exact submitted Word document is the authoritative version. Previous GitHub text reconstructions have been removed; the original .docx has **not yet been added to this repository**.
+The exact submitted Word document is the authoritative version. Previous GitHub text reconstructions have been removed. [View my original Word audit report](artefacts/Security%20Audit%20of%20a%20Containerised%20Cloud%20Application%20Using%20OpenVAS.docx).
 
 ### Hybrid cloud provider comparison — AWS Outposts and Microsoft Azure Local
 
