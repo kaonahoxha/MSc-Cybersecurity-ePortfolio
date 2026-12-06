@@ -437,6 +437,20 @@ This was a **documentation-based comparison**, not a practical deployment or pri
 
 These activities reinforced that evidence quality and scope are as important as tool output: a scan should not be presented as complete without examining its configuration and failures, while a vendor comparison should distinguish provider claims from verified operating outcomes. For a stronger future assessment, I would validate container security settings directly, run application-focused testing and evaluate providers against one specified workload with an explicit costing method.
 
+## Unit 8: Disaster Recovery and Business Continuity
+
+### Azure disaster recovery plan — file-level recovery with Restic
+
+I designed a file-level disaster recovery strategy for a proposed Azure-hosted document management application. It uses encrypted Restic snapshots stored in Azure Blob Storage, with an assumed **30-minute RTO** and **15-minute RPO**. The incident scenario is accidental deletion of application data, followed by snapshot restoration and integrity verification.
+
+During preparation, Azure for Students rejected the selected West Europe deployment through a `RequestDisallowedByAzure` regional policy. **No VM, backup or restoration was successfully deployed or tested**, so the objectives remain theoretical rather than measured. This was an important practical limitation: recovery depends on permitted infrastructure as well as a documented procedure.
+
+[Read my Unit 8 Disaster Recovery forum report](artefacts/unit8-disaster-recovery.md)
+
+### Reflection
+
+The work reinforced that backup frequency alone does not guarantee a recovery point and that a calculated restoration budget does not prove the recovery time. A future test should measure restored-file integrity, the most recent recoverable snapshot and end-to-end recovery time after confirming permitted Azure regions.
+
 ## Later units and final submission
 
 Before final submission, I will:
